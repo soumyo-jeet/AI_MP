@@ -5,6 +5,7 @@ import strategies.HillClimbing;
 import strategies.RandomRestartHillClimbing;
 import systeminterface.INQueens;
 import utils.AccuracyCalculator;
+import gui.Window;
 
 public class Main {
 
@@ -15,14 +16,15 @@ public class Main {
         // solver1.solve(4);
         
         //INQueens solver2 = new Logger(new RunTimeCalculator(new RandomRestartHillClimbing()));
-        // solver2.solve(4);
+        //solver2.solve(4);
 
-        INQueens solver3 = new Logger(new RunTimeCalculator(new BeamSearching(500)));
+        //INQueens solver3 = new Logger(new RunTimeCalculator(new BeamSearching(500)));
 
         // accuracy calculations
         // AccuracyCalculator.accuracyScore(solver1, 100);
         // AccuracyCalculator.accuracyScore(solver2, 100);
-        AccuracyCalculator.accuracyScore(solver3, 100);
+        //AccuracyCalculator.accuracyScore(solver3, 100);
+        new Window();
     }
     
 }
