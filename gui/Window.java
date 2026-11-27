@@ -4,9 +4,10 @@ package gui;
 import javax.swing.*;
 import java.awt.event.*;
 import java.awt.*;
+import utils.Property;
 
 public class Window {
-    public static final Font font=new Font("JetBrains Mono", Font.PLAIN, 13);
+    public static final Font font=new Font("JetBrains Mono", Font.PLAIN, 14);
     JFrame frame;
     JButton run;
     String[] algorithms={"Beam Search","Hill Climbing","Random Restart Hill Climbing"};
@@ -40,8 +41,9 @@ public class Window {
         gbc.weighty=1.0;
 
         devInfo=new JTextArea();
-        devInfo.setEditable(false);
         devInfo.setFont(font);
+        devInfo.setText(Property.getSysInfo());
+        devInfo.setEditable(false);
         gbc.gridx=0;
         gbc.gridy=1;
         gbc.weightx=0.2;
