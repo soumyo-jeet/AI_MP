@@ -7,20 +7,19 @@ public class Property {
 
         Properties prop=System.getProperties();
         Runtime runtime=Runtime.getRuntime();
-        info.append("System Information\n\n");
+        info.append("SYSTEM INFORMATION\n");
         info.append("OS Name: ").append(prop.getProperty("os.name")).append("\n");
         info.append("OS Version: ").append(prop.getProperty("os.version")).append("\n");
         info.append("Architecture: ").append(prop.getProperty("os.arch")).append("\n");
 
-        // Java Information
+
         info.append("\nJAVA INFORMATION\n");
         info.append("Java Version: ").append(prop.getProperty("java.version")).append("\n");
-        info.append("Java Vendor: ").append(prop.getProperty("java.vendor")).append("\n");
         info.append("JVM Name: ").append(prop.getProperty("java.vm.name")).append("\n");
         info.append("JVM Version: ").append(prop.getProperty("java.vm.version")).append("\n");
 
 
-        // Memory Information (JVM Heap)
+
         long totalMemory = runtime.totalMemory() / (1024 * 1024);
         long freeMemory = runtime.freeMemory() / (1024 * 1024);
         long maxMemory = runtime.maxMemory() / (1024 * 1024);
@@ -34,7 +33,7 @@ public class Property {
 
         // Processor Information
         info.append("\nPROCESSOR INFORMATION\n");
-        info.append("Available CPUs: ").append(runtime.availableProcessors()).append("\n");
+        info.append("Available CPUs: ").append(runtime.availableProcessors()).append("\n\n");
 
         return info.toString();
 
